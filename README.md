@@ -59,3 +59,7 @@ images/            Dashboard screenshots
 
 IBM HR Analytics Dataset:
 https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
+
+## 📄 License
+
+MIT License
